@@ -1,13 +1,13 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router";
 import { useDispatch, useSelector } from "react-redux";
-
+import Form from "../../components/Form/Form"
 import { getToday } from "../../config/config";
 import {
   addTransaction,
   updateTransaction,
 } from "../../features/transactions/transactionSlice";
-import Form from "../../components/form/Form";
+
 import NotFound from "../NotFound/NotFound";
 
 const CreateTransaction = () => {

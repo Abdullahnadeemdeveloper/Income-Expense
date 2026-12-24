@@ -1,7 +1,7 @@
 import { memo } from "react";
 
 import EmptyState from "../EmptyState/EmptyState";
-import TransactionCard from "../../row/Row";
+import TransactionCard from "../../Row/Row";
 
 const TransactionList = memo(({ transactions, onView, onEdit, onDelete, hasAnyTransactions, hasSearch }) => {
   console.log("TransactionList rendered");
